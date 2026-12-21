@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"secureauth-desc": "صارف کوں لاگ ان کیتے اپݨا IP شامل کرݨ ڈیو۔ ٻئے IP توں لاگ ان ناکام تھی ویسی۔",
+	"secureauthinfo": "SecureAuthInfo",
+	"special-secureauth-info": "محفوظ تصدیق معلومات",
+	"secureauth-info-userinfo": "صارف معلومات",
+	"secureauth-current-ip": "تہاݙا حالیہ لاگ ان IP:",
+	"secureauth-whitelist-ip": "تہاݙے صارف ناں لاگ ان کیتے وائٹ لسٹ IP:",
+	"action-sa-access": "SecureAuthInfo تے پڄو",
+	"right-sa-access": "[[Special:SecureAuthInfo|SecureAuthInfo]] تئیں رسائی"
+}
